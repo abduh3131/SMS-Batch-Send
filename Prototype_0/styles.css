@@ -1,0 +1,61 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern and clean font */
+    background-color: #f8f9fa;
+    color: #333; /* Universal text color for better readability */
+    line-height: 1.6; /* Improves readability */
+    margin: 0;
+    padding: 20px; /* Adds some padding around the content */
+}
+
+.container {
+    max-width: 600px;
+    margin: 20px auto; /* Adds top and bottom margins for better spacing */
+    padding: 25px;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 12px; /* Slightly larger radius for a softer look */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* More pronounced shadow for 3D effect */
+    transition: transform 0.3s ease-in-out; /* Smooth transition for interactive elements */
+}
+
+h1 {
+    color: #007bff;
+    margin-bottom: 16px; /* More space below the header */
+    font-size: 24px; /* Larger font size for the header */
+}
+
+input[type="file"], input[type="number"], select, input[type="tel"], input[type="text"] {
+    margin-bottom: 15px; /* Uniform margin for all input types */
+    padding: 10px; /* Larger padding for better touch interaction */
+    border: 2px solid #ccc; /* Thicker border makes it easier to focus visually */
+    border-radius: 8px; /* Uniform border-radius */
+    width: calc(100% - 24px); /* Ensures padding does not affect overall width */
+    transition: border-color 0.3s; /* Smooth transition for border color */
+}
+
+input[type="file"]:hover, input[type="number"]:hover, select:hover, input[type="tel"]:hover, input[type="text"]:hover {
+    border-color: #007bff; /* Changes border color on hover */
+}
+
+button {
+    padding: 12px 25px; /* Increased padding for a better click area */
+    background-color: #007bff;
+    color: #fff;
+    font-size: 16px; /* Larger font size for readability */
+    border: none;
+    border-radius: 8px; /* Consistent with input fields */
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s; /* Smooth transitions for hover effects */
+}
+
+button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px); /* Slight raise effect on hover */
+}
+
+/* Additional styles for form elements focus state for accessibility */
+input[type="file"]:focus, input[type="number"]:focus, select:focus, input[type="tel"]:focus, input[type="text"]:focus, button:focus {
+    outline: none;
+    border-color: #0056b3;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.5);
+}
